@@ -1,0 +1,6 @@
+.env*
+.git
+CourseWeb.java
+compose.yaml
+README.md
+verify_web.py

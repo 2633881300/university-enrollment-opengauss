@@ -1,0 +1,24 @@
+*{box-sizing:border-box}
+:root{font:16px/1.55 Inter,"Microsoft YaHei",sans-serif;color:#182431;background:#eef3f5}
+body{margin:0}
+header{padding:3.25rem max(1rem,calc((100% - 67rem)/2));background:#122d46;color:#f7fafc;border-bottom:4px solid #00a391}
+h1,h2,p{margin:0}h1{font-size:clamp(2rem,5vw,3.1rem);letter-spacing:-.04em}header p{margin-top:.35rem;color:#bad2de}
+main{max-width:69rem;margin:2rem auto;padding:0 1rem;display:grid;gap:1.25rem}
+section{border:1px solid #d5e1e8;border-radius:.8rem;background:#fff;padding:1.4rem}
+h2{font-size:1.2rem;margin-bottom:1rem}
+.enroll{display:flex;flex-wrap:wrap;gap:1rem;align-items:end}
+.enroll label{display:grid;gap:.35rem;font-weight:600}
+.bar{display:flex;align-items:baseline;gap:1rem;justify-content:space-between;flex-wrap:wrap}
+select,input,button{font:inherit;border-radius:.35rem;padding:.5rem .65rem}
+select,input{border:1px solid #a7b9c4;background:#fff;color:inherit}
+input[type=number]{width:5rem}
+button{border:1px solid #076c63;background:#076c63;color:#fff;cursor:pointer}
+button:hover{filter:brightness(.9)}
+button.light{background:#edf5f5;color:#065c55;border-color:#afc9c7}
+button.danger{background:#fff;color:#8b2a37;border-color:#e0b4b9}
+.table{overflow:auto}
+table{border-collapse:collapse;width:100%;min-width:35rem}
+th,td{text-align:left;padding:.7rem .55rem;border-bottom:1px solid #e2eaf0}
+th{background:#eef4f7;color:#415b6b;font-size:.9rem}
+small{color:#59707e}.flash{padding:.7rem 1rem;background:#d9f2e9;color:#075b4a;border-radius:.5rem}
+@media(max-width:38rem){header{padding:2rem 1rem}section{padding:1rem}.enroll{display:grid}.enroll select{width:100%}}

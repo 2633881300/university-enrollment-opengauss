@@ -1,0 +1,10 @@
+services:
+  web:
+    build: .
+    environment:
+      LAB_DB_PASSWORD: ${LAB_DB_PASSWORD:?在 .env 中设置实验数据库密码}
+      LAB_DB_URL: ${LAB_DB_URL:-jdbc:opengauss://192.168.100.31:26000/codex_courseweb}
+      LAB_DB_USER: ${LAB_DB_USER:-codex_web_user}
+    ports:
+      - "127.0.0.1:8087:8080"
+    restart: "no"
